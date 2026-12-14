@@ -1,6 +1,6 @@
 module github.com/taihen/mcp-ripestat
 
-go 1.26.12
+go 1.27.5
 
 require github.com/modelcontextprotocol/go-sdk v1.9.1
 
