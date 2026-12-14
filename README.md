@@ -89,7 +89,7 @@ across stateless concurrent requests.
 
 ### Prerequisites
 
-- Go 1.26.2 or higher
+- Go 1.27.5 or higher
 - Make
 
 ```bash
